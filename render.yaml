@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: workwithdignity-backend
+    env: node
+    rootDir: Backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 5050
+      - key: MONGO_URI
+        sync: false
